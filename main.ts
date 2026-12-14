@@ -1,15 +1,17 @@
 // Bitcoin Next Friday: one exact number, one concrete reason.
-// Spot was about $47,868 on Sunday Dec 13, 2026 after a rejection
-// near $48,000. The dated catalyst for Friday Dec 18 is the Bank of
-// Japan decision that same day, with a hike to 1.50% widely expected.
-// A higher yen funding rate pressures borrowed-yen carry trades to
-// cut risk, and Friday books are thin, so forced selling can push
-// Bitcoin a few percent below spot into the close.
+// Revision 2: add the checkable magnitude. Reuters' Dec 1-9 poll had
+// all 70 economists expecting a 25bp hike to 1.50% at the Dec 17-18
+// meeting, Japan's highest policy rate since 1995. Spot was $47,607
+// early Dec 14 (CoinGecko via press snapshot) after failing to hold
+// $48,000, with U.S. spot ETFs shedding $197M on Dec 11, so there is
+// no strong bid under a yen-carry unwind. $46,380 is about 2.6% below
+// that spot, a one-day carry-unwind move into thin Friday books.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Bitcoin $46,420 at the Friday Dec 18 close: the Bank of Japan hikes " +
-  "to 1.50% that day, forcing borrowed-yen trades to sell into thin books.";
+  "Bitcoin $46,380 at the Friday Dec 18 close: the Bank of Japan's 25bp " +
+  "hike to 1.50%, its highest since 1995, forces yen-carry selling " +
+  "into thin Friday books.";
 
 if (line.length < 1 || line.length > 160) {
   throw new Error(`entry line must be 1-160 characters, got ${line.length}`);
