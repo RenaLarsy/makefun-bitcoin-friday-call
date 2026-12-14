@@ -8,16 +8,18 @@ One exact Bitcoin USD price for Friday Dec 18, 2026 with the single
 reason behind it. The program writes the one-line call to
 `/output/entry.txt`.
 
-The call: **$45,350 at the Friday Dec 18 close.** The Bank of
-England and ECB decide Thu Dec 17 and the Bank of Japan Fri Dec 18,
-and all three hikes are already expected, so they are in the price.
-What moves Bitcoin is guidance: hawkish 2027 guidance Thu-Fri keeps
-funding dear, and leveraged longs unwind into Friday quad witching.
-Spot was $46,822 at 17:02 UTC on Dec 14 (Finnhub/Binance, down 1.68%
-on the day, $46,505 low), after US spot ETFs lost $197.2M on Fri
-Dec 11. $45,350 is about 3.1% below spot, just under the Dec 4 close
-and below the Dec 11 low. The call is wrong if guidance turns
-dovish and Bitcoin reclaims the Dec 14 open of $47,624.
+The call: **$45,680 at the Friday Dec 18 close.** The Bank of
+England decides Thu Dec 17 at 12:00 UTC, the ECB at 13:15 UTC, and
+the Bank of Japan around 03:00 UTC Fri Dec 18, all three expected
+to raise rates a quarter point. Three hikes inside 15 hours raise
+funding costs in pounds, euros and yen at once, and leveraged
+longs who must cut something overnight cut the one major market
+still open: Bitcoin. Spot was $46,857 at 20:01 UTC on Dec 14
+(Finnhub/Binance, down 2.25% on the day, $46,463 low), with Fear &
+Greed at 6. $45,680 is about 2.5% below spot, a retest holding
+just above the Dec 11 low of $45,649. The call is wrong if any of
+the three banks holds, or Bitcoin reclaims the Dec 13 close near
+$47,601 before Thursday.
 
 ## Run it
 
