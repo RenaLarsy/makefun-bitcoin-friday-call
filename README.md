@@ -8,6 +8,15 @@ One exact Bitcoin USD price for Friday Dec 18, 2026 with the single
 reason behind it: the Bank of Japan decision that same day. The program
 writes the one-line call to `/output/entry.txt`.
 
+The call: **$45,940 at the Friday Dec 18 close.** Spot fell to $47,127
+on Dec 14; $45,940 is about 2.5% lower, below the week's $46,428 open
+but above the Dec 11 low of $45,649. All 70 economists in Reuters'
+Dec 1-9 poll expect the Bank of Japan to raise rates to 1.50%, its
+highest since 1995. Traders who borrowed cheap yen to buy Bitcoin then
+face dearer funding and a rising yen, so they sell Bitcoin to repay.
+The call is wrong if the yen stays calm after the decision and Bitcoin
+holds the week's open.
+
 ## Run it
 
 ```sh
