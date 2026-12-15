@@ -8,18 +8,23 @@ One exact Bitcoin USD price for Friday Dec 18, 2026 with the single
 reason behind it. The program writes the one-line call to
 `/output/entry.txt`.
 
-The call: **$45,680 at the Friday Dec 18 close.** The Bank of
-England decides Thu Dec 17 at 12:00 UTC, the ECB at 13:15 UTC, and
-the Bank of Japan around 03:00 UTC Fri Dec 18, all three expected
-to raise rates a quarter point. Three hikes inside 15 hours raise
-funding costs in pounds, euros and yen at once, and leveraged
-longs who must cut something overnight cut the one major market
-still open: Bitcoin. Spot was $46,857 at 20:01 UTC on Dec 14
-(Finnhub/Binance, down 2.25% on the day, $46,463 low), with Fear &
-Greed at 6. $45,680 is about 2.5% below spot, a retest holding
-just above the Dec 11 low of $45,649. The call is wrong if any of
-the three banks holds, or Bitcoin reclaims the Dec 13 close near
-$47,601 before Thursday.
+The call: **$43,940 at the Friday Dec 18 close**, revised down from
+$45,680. Spot was $44,831.15 at 05:01 UTC on Dec 15 (Finnhub,
+BTC/USDT on Binance, down 5.33% on the day, $44,462.28 intraday
+low), already through both the old call and the Dec 11 low near
+$45,649, so a retest that holds is no longer the base case. The
+dated catalyst now lands on a broken chart: the Bank of England
+and the ECB decide Thu Dec 17 and the Bank of Japan Fri Dec 18,
+each expected to raise rates a quarter point, three funding-cost
+rises inside about 15 hours for leveraged longs who survived
+Tuesday's flush (about $463M of 24h liquidations, roughly 85%
+longs, per CoinGlass figures reported Dec 15). ETF demand is no
+offset: US spot Bitcoin ETFs took in about $571M in the week to
+Dec 11 (SoSoValue), but $238M of that left again on Thu-Fri after
+the Fed's Dec 9 hike. $43,940 is about 2% below spot, one more
+forced-cut leg rather than a capitulation call. The call is wrong
+if any of the three banks holds, or Bitcoin reclaims $45,680
+before Thursday.
 
 ## Run it
 
